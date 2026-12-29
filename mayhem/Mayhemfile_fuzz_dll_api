@@ -1,0 +1,9 @@
+project: savantenvs/r8brain-free-src
+target: fuzz_dll_api
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dll_api/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dll_api
+    libfuzzer: true
+    timeout: 30

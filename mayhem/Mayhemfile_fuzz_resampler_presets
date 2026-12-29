@@ -1,0 +1,9 @@
+project: savantenvs/r8brain-free-src
+target: fuzz_resampler_presets
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resampler_presets/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_resampler_presets
+    libfuzzer: true
+    timeout: 30
